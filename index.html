@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<!-- Highcare Medical Centre Website - Professional Healthcare Provider -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+    <title>Highcare Medical Centre</title>
+</head>
+<body>
+    <!-- HEADER: Sticky navigation with responsive mobile menu -->
+    <header>
+        <div class="container header-inner">
+            <a href="#home" class="logo">Highcare Medical Centre</a> 
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#testimonials">Testimonials</a></li>
+                    <li><a href="#appointment">Appointment</a></li>
+                    <li><a href="#contact" class="contact-link">Contact Us</a></li>
+                </ul>
+            </nav>
+            <button id="menuBtn" class="menu-btn" aria-label="Open navigation">
+                <i class="fa fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- MOBILE SIDE MENU: Hidden by default, opens on menu button click -->
+    <aside id="sideNav" class="side-nav" aria-hidden="true">
+        <button id="closeBtn" class="close-btn" aria-label="Close navigation">
+            <i class="fa fa-times"></i>
+        </button>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#appointment">Appointment</a></li>
+                <li><a href="#contact" class="contact-link">Contact Us</a></li>
+            </ul>
+        </nav>
+    </aside>
+
+    <!-- MAIN CONTENT: All page sections -->
+    <main>
+        <!-- HERO SECTION: Welcome banner with main value proposition -->
+        <section id="home">
+            <div class="hero">
+                <div class="hero-wrapper">
+                    <div class="hero-text">
+                       <!--  <span class="eyebrow">Trusted Care in Highfield</span> -->
+                        <h1>Clinic Care That Feels Personal and Reliable</h1>
+                        <p>Highcare Medical Centre brings together an expert clinical team, modern diagnostics, and welcoming support for same-day appointments and continuous follow-up care.</p>
+                        <div class="hero-badges">
+                            <div class="hero-badge"><i class="fa fa-clock-o"></i>24/7 Emergency Support</div>
+                            <div class="hero-badge"><i class="fa fa-user-md"></i>Experienced Doctors</div>
+                            <div class="hero-badge"><i class="fa fa-flask"></i>Trusted Diagnostics</div>
+                        </div>
+                        <div class="cta">
+                            <button class="btn btn-primary" onclick="scrollToAppointment()">Request Appointment</button>
+                            <!--<a href="https://wa.me/263776195531" target="_blank" rel="noreferrer" class="btn btn-whatsapp">Book via WhatsApp</a>-->
+                            <a href="https://wa.me/263776195531" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">Book via WhatsApp</a>
+                        </div>
+                    </div>
+                    <div class="hero-image">
+                        <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=900&q=80" alt="Healthcare professional" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION: Clinic overview and mission -->
+        <section id="about">
+            <div class="container section-block">
+                <h2 class="sub-title"><i class="fa fa-info-circle"></i> About Us</h2>
+                <div class="about-content">
+                    <p>Highcare Medical Centre is a trusted 24-hour healthcare provider dedicated to delivering high-quality medical care to individuals and families in our community. We put your comfort, safety, and wellbeing first with modern diagnostic services and compassionate clinical support.</p>
+                    <p>From general consultations to emergency care and imaging services, our experienced team is here to support you at every step of your health journey.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- WHY CHOOSE US SECTION: Clinic strengths and values -->
+        <section id="why">
+            <div class="container section-block">
+                <h2 class="sub-title">Why Highcare Stands Out</h2>
+                <p class="section-intro">Our clinic combines compassionate patient support with quick access to medical expertise, diagnostic clarity, and confident follow-up care.</p>
+                <div class="why-grid">
+                    <div class="why-card">
+                        <div class="card-icon"><i class="fa fa-heart"></i></div>
+                        <h3>Care That Listens</h3>
+                        <p>We take time to understand your needs and make sure every treatment plan fits your family.</p>
+                    </div>
+                    <div class="why-card">
+                        <div class="card-icon"><i class="fa fa-briefcase"></i></div>
+                        <h3>Professional Team</h3>
+                        <p>Our nurses and doctors work together to deliver accurate, trustworthy, and efficient medical support.</p>
+                    </div>
+                    <div class="why-card">
+                        <div class="card-icon"><i class="fa fa-shield"></i></div>
+                        <h3>Safe, Modern Clinic</h3>
+                        <p>We maintain a clean, welcoming facility with up-to-date equipment and infection-safe protocols.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICES SECTION: Key medical services offered (3 cards) -->
+        <section id="services">
+            <div class="container section-block">
+                <h2 class="sub-title">Our Services</h2>
+                <div class="services-box">
+                    <div class="services-card">
+                        <h3><i class="fa fa-stethoscope"></i> General Consultation</h3>
+                        <p>Personalised examinations and treatment plans designed for your long-term health and wellness.</p>
+                    </div>
+                    <div class="services-card">
+                        <h3><i class="fa fa-medkit"></i> X-ray</h3>
+                        <p>Fast and safe imaging with clear results to support accurate diagnosis and prompt care.</p>
+                    </div>
+                    <div class="services-card">
+                        <h3><i class="fa fa-heartbeat"></i> Emergency Care</h3>
+                        <p>24/7 rapid response for urgent medical situations with experienced staff ready to help.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TESTIMONIALS SECTION: Patient reviews and ratings (3 cards) -->
+        <section id="testimonials">
+            <div class="container section-block">
+                <h2 class="sub-title">Patient Testimonials</h2>
+                <div class="testimonials-box">
+                    <div class="testimonial-card">
+                        <div class="stars">
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"Highcare Medical Centre provided exceptional care during my family's health crisis. The staff was professional, compassionate, and truly went above and beyond. I highly recommend them to anyone seeking quality healthcare."</p>
+                        <div class="testimonial-author">
+                            <h4>Perseverance Mlambo</h4>
+                            <p>Patient since 2026</p>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="stars">
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"I appreciate the 24/7 availability. When my child had a fever at midnight, the clinic was there for us. The doctors were thorough and the diagnosis was accurate. Best medical centre in Hatfield!"</p>
+                        <div class="testimonial-author">
+                            <h4>Irvine Tangwena</h4>
+                            <p>Patient since 2025</p>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="stars">
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"The X-ray services are top-notch with quick results. The staff explained everything clearly and my medical aid was processed smoothly. Very impressed with the professionalism and efficiency."</p>
+                        <div class="testimonial-author">
+                            <h4>Clara Chipembere</h4>
+                            <p>Patient since 2025</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- APPOINTMENT SECTION: Booking form connected to Formspree email service -->
+        <section id="appointment">
+            <div class="container section-block">
+                <h2 class="sub-title">Book an Appointment</h2>
+                <div class="appointment-form">
+                    <form action="https://formspree.io/f/mlgaellg" method="POST">
+                        <div class="form-group">
+                            <input type="text" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" name="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" name="phone" placeholder="Your Phone" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="date" name="date" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea name="message" placeholder="Additional Message"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Submit Appointment</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ SECTION: Expandable frequently asked questions (4 items) -->
+        <section id="faq">
+            <div class="container section-block">
+                <h2 class="sub-title">Frequently Asked Questions</h2>
+                <div class="faq-container">
+                    <div class="faq-item">
+                        <button class="faq-question" onclick="toggleFaq(this)">
+                            <span>Do you accept medical aid?</span>
+                            <i class="fa fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Yes, we accept most major medical aid schemes. Our team can verify your coverage and assist with claims processing. Please bring your medical aid card to your appointment.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question" onclick="toggleFaq(this)">
+                            <span>What are your operating hours?</span>
+                            <i class="fa fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>We operate 24/7 to serve our community. Our general consultations are available during standard business hours, while emergency services are available around the clock with dedicated staff on standby.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question" onclick="toggleFaq(this)">
+                            <span>Do I need to book an appointment in advance?</span>
+                            <i class="fa fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>While we welcome walk-ins, we recommend booking an appointment in advance to minimize wait times. You can book online through our appointment form or call us directly at +263 71 462 0110.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question" onclick="toggleFaq(this)">
+                            <span>What payment methods do you accept?</span>
+                            <i class="fa fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>We accept cash, bank transfers, and mobile money payments. For patients with valid medical aid, we can bill directly to your scheme. Please inquire about payment plans for larger services.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION: Phone, WhatsApp, and location information -->
+        <section id="contact">
+            <div class="container section-block contact-section">
+                <h2 class="sub-title">Contact Us</h2>
+                <div class="contact-info">
+                    <p>Need care now? Reach out for appointments, advice, or emergency assistance.</p>
+                    <div class="contact-cards">
+                        <div class="contact-card">
+                            <i class="fa fa-phone"></i>
+                            <h3>Call Us</h3>
+                            <p><a href="tel:+263776195531">+263776195531</a></p>
+                        </div>
+                        <div class="contact-card">
+                            <i class="fa fa-whatsapp"></i>
+                            <h3>WhatsApp</h3>
+                            <!-- <p><a href="https://wa.me/263776195531" target="_blank" rel="noreferrer">Chat with us</a></p> -->
+                            <p><a href="https://wa.me/263776195531" target="_blank" rel="noopener noreferrer">Chat with us</a></p>
+                        </div>
+                        <div class="contact-card">
+                            <i class="fa fa-map-marker"></i>
+                            <h3>Location</h3>
+                            <p>Highfield, Harare, Zimbabwe</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER: Copyright information -->
+    <footer>
+        <div class="container footer-inner">
+            <p>© 2026 Highcare Medical Centre. Reliable care for every family.</p>
+        </div>
+    </footer>
+
+    <!-- JAVASCRIPT: Navigation and interaction functions -->
+    <script>
+        // Toggle mobile side navigation open/close
+        function toggleSideNav(open) {
+            var sideNav = document.getElementById('sideNav');
+            document.body.classList.toggle('no-scroll', open);
+            sideNav.classList.toggle('open', open);
+            sideNav.setAttribute('aria-hidden', !open);
+        }
+
+        document.getElementById('menuBtn').addEventListener('click', function () {
+            toggleSideNav(true);
+        });
+
+        document.getElementById('closeBtn').addEventListener('click', function () {
+            toggleSideNav(false);
+        });
+
+        // Close menu when navigation link is clicked
+        document.querySelectorAll('.side-nav nav a, .main-nav a').forEach(function (link) {
+            link.addEventListener('click', function () {
+                toggleSideNav(false);
+            });
+        });
+
+        // Smooth scroll to contact section
+        <!------ Button Scrolling ------>
+
+        function scrollToContact() {
+            var contactSection = document.getElementById('contact');
+            if (contactSection) {
+                contactSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+        }
+
+        // Smooth scroll to appointment section
+        function scrollToAppointment() {
+            var appointmentSection = document.getElementById('appointment');
+            if (appointmentSection) {
+                appointmentSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+        }
+
+        // Toggle FAQ question expand/collapse with animation
+        function toggleFaq(button) {
+            var faqItem = button.parentElement;
+            var answer = faqItem.querySelector('.faq-answer');
+            var chevron = button.querySelector('i');
+            
+            faqItem.classList.toggle('active');
+            
+            if (faqItem.classList.contains('active')) {
+                answer.style.maxHeight = answer.scrollHeight + 'px';
+                chevron.classList.remove('fa-chevron-down');
+                chevron.classList.add('fa-chevron-up');
+            } else {
+                answer.style.maxHeight = '0';
+                chevron.classList.remove('fa-chevron-up');
+                chevron.classList.add('fa-chevron-down');
+            }
+        }
+    </script>
+</body>
+</html>
